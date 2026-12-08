@@ -14,7 +14,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Person","name":"Abdihamid Siraji","jobTitle":"Tech Reviewer","sameAs":["https://www.linkedin.com/in/abdihamid-siraji-56bb94292"],"address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"}},
 {"@type":"Organization","name":"Tech by Hamidi","sameAs":["https://youtube.com/@techbyhamidi","https://www.tiktok.com/@techbyhamidi","https://www.instagram.com/techbyhamidi","https://x.com/techbyhamidi","https://www.facebook.com/share/1FNGzphDeG/"],"founder":{"@type":"Person","name":"Abdihamid Siraji"},"email":"techbyhamidi@gmail.com"},
-{"@type":"Store","name":"Hanov Store","telephone":"+254726205625","founder":{"@type":"Person","name":"Abdihamid Siraji"},"address":{"@type":"PostalAddress","streetAddress":"DAMA House, Al-Amana Exhibition, opposite Luthuli House, Shop No. 1","addressLocality":"Nairobi","addressCountry":"KE"},"hasMap":"https://maps.app.goo.gl/QdimEbpoEDy2346H8"},
+{"@type":"Store","name":"Hanov Electronics","telephone":"+254726205625","founder":{"@type":"Person","name":"Abdihamid Siraji"},"address":{"@type":"PostalAddress","streetAddress":"DAMA House, Al-Amana Exhibition, opposite Luthuli House, Shop No. 1","addressLocality":"Nairobi","addressCountry":"KE"},"hasMap":"https://maps.app.goo.gl/QdimEbpoEDy2346H8"},
 {"@type":"WebSite","name":"Tech by Hamidi","description":"Making technology easier to understand."}]}
 </script>
 <script>window.onerror=function(m,u,l){var a=document.getElementById("app");if(a)a.innerHTML="<p style=\"padding:24px;color:#fff\">This page hit an error: "+m+" (line "+l+"). Please send this message to the site owner.</p>"}</script>
@@ -106,7 +106,7 @@ const C={
   {name:"LinkedIn",handle:"Abdihamid Siraji",url:"https://www.linkedin.com/in/abdihamid-siraji-56bb94292"}
  ],
  shop:"https://tr.ee/0lOLzYQ8tt",
- wa:"254726205625", waText:"Hi Hanov Store, I found you through Tech by Hamidi.",
+ wa:"254726205625", waText:"Hi Hanov Electronics, I found you through Tech by Hamidi.",
  cats:["Smartphones","Gadgets","AI and Tech News","Future Technology"],
  /* To add a review: copy one object, set placeholder:false, add thumb (image URL), url (YouTube link), date. */
  reviews:[
@@ -130,7 +130,7 @@ const li=()=>C.social.find(s=>s.name==="LinkedIn");
 const chip=s=>s.url?`<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.name}</a>`:`<span title="Add this link in the config">${s.name} (add link)</span>`;
 const socials=(list=C.social)=>`<div class="soc">${list.map(chip).join("")}</div>`;
 const card=r=>`<article class="card"><div class="th">${r.thumb?`<img src="${r.thumb}" alt="${r.title}" loading="lazy" style="width:100%;height:100%;object-fit:cover">`:"Thumbnail placeholder"}</div><div class="b"><span class="tag">${r.cat}</span>${r.placeholder?'<span class="pill">Placeholder</span>':""}<h3 style="margin-top:8px">${r.title}</h3><p>${r.desc}</p>${r.date?`<p style="font-size:.8rem">${r.date}</p>`:""}${r.url?`<a href="${r.url}" target="_blank" rel="noopener noreferrer" style="color:var(--ac2);font-weight:650">Watch original \u2192</a>`:'<span style="color:var(--mut);font-size:.85rem">Link coming soon</span>'}</div></article>`;
-const hanovBox=()=>`<div class="hanov"><div class="hg"><div><span class="eyebrow">My Business</span><h2>Hanov Store: Know Your Phone Before You Buy It</h2><p>Hanov Store is my phone shop at DAMA House, Al-Amana Exhibition, opposite Luthuli House, Shop No. 1 (left-hand side), Luthuli Avenue, Nairobi. We don\u2019t push sales. We help you understand what you are buying, and then we sell it to you.</p><p>Our reviews say what is good and what is not good about a phone, so you can check them before you decide.</p><div class="row"><a class="btn p" href="https://wa.me/${C.wa}?text=${encodeURIComponent(C.waText)}" target="_blank" rel="noopener noreferrer">WhatsApp 0726 205625</a><a class="btn" href="${C.hanov}" target="_blank" rel="noopener noreferrer">Find Hanov Store on Maps</a></div></div><img class="pic" src="${IMG.shop}" alt="Abdihamid Siraji at Hanov Store, Nairobi" loading="lazy" style="aspect-ratio:4/5"></div></div>`;
+const hanovBox=()=>`<div class="hanov"><div class="hg"><div><span class="eyebrow">My Business</span><h2>Hanov Electronics: Know Your Phone Before You Buy It</h2><p>Hanov Electronics is my phone shop at DAMA House, Al-Amana Exhibition, opposite Luthuli House, Shop No. 1 (left-hand side), Luthuli Avenue, Nairobi. We don\u2019t push sales. We help you understand what you are buying, and then we sell it to you.</p><p>Our reviews say what is good and what is not good about a phone, so you can check them before you decide.</p><div class="row"><a class="btn p" href="https://wa.me/${C.wa}?text=${encodeURIComponent(C.waText)}" target="_blank" rel="noopener noreferrer">WhatsApp 0726 205625</a><a class="btn" href="${C.hanov}" target="_blank" rel="noopener noreferrer">Find Hanov Electronics on Maps</a></div></div><img class="pic" src="${IMG.shop}" alt="Abdihamid Siraji at Hanov Electronics, Nairobi" loading="lazy" style="aspect-ratio:4/5"></div></div>`;
 const cta=(h,p,b)=>`<section><div class="w"><div class="hanov"><h2>${h}</h2><p>${p}</p>${b}</div></div></section>`;
 
 const P={
@@ -151,7 +151,7 @@ about(){return `<section><div class="w" style="max-width:760px"><span class="eye
 <h2 style="margin-top:40px">Why Tech by Hamidi</h2><p>Technology can feel confusing, and buying it can feel risky. I started Tech by Hamidi to give honest, practical and useful content that helps people decide with confidence. My mission is simple: ${C.mission.toLowerCase()}</p>
 <h2 style="margin-top:40px">Where I\u2019m going</h2><p>I want to become one of Kenya\u2019s most trusted technology reviewers, and over time expand my coverage to global technology, including China tech.</p>
 <div class="row" style="margin:28px 0"><a class="btn p" href="#reviews">See my content</a><a class="btn" href="#contact">Get in touch</a></div>
-<p>Professional profile: ${li().url?`<a style="color:var(--ac2)" href="${li().url}" target="_blank" rel="noopener noreferrer">${li().handle} on LinkedIn</a>`:"LinkedIn link coming soon"}. I also run <a style="color:var(--ac2)" href="${C.hanov}" target="_blank" rel="noopener noreferrer">Hanov Store</a>, my phone retail business.</p></div></section>
+<p>Professional profile: ${li().url?`<a style="color:var(--ac2)" href="${li().url}" target="_blank" rel="noopener noreferrer">${li().handle} on LinkedIn</a>`:"LinkedIn link coming soon"}. I also run <a style="color:var(--ac2)" href="${C.hanov}" target="_blank" rel="noopener noreferrer">Hanov Electronics</a>, my phone retail business.</p></div></section>
 <section class="alt"><div class="w"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><img class="pic" src="${IMG.about}" alt="Abdihamid Siraji filming with a phone" loading="lazy"><img class="pic" src="${IMG.event}" alt="Abdihamid Siraji at ABF 2026" loading="lazy"></div></div></section>`},
 reviews(){return `<section><div class="w"><span class="eyebrow">Reviews & Content</span><h1 style="font-size:clamp(2rem,7vw,3.4rem)">Reviews & Content</h1><p>Videos link to the original posts on TikTok. Cards marked Placeholder are samples.</p><div class="filters" id="fl"></div><div class="grid" id="gr"></div></div></section>`},
 work(){return `<section><div class="w"><span class="eyebrow">Work With Me</span><h1 style="font-size:clamp(2rem,7vw,3.4rem)">Let\u2019s Create Something Meaningful.</h1><p style="max-width:680px;font-size:1.1rem">Tech by Hamidi works with technology brands and businesses to create engaging, informative, and authentic technology content for audiences in Kenya.</p></div></section>
@@ -183,7 +183,7 @@ function formUI(){$("#cf").onsubmit=e=>{e.preventDefault();
 $("#foot").innerHTML=`<div class="fg"><div><div class="logo" style="font-size:1.2rem">Tech by <b>Hamidi</b></div><p style="margin-top:8px">Tech Reviewer.<br>${C.mission}</p></div>
 <div><h4>Pages</h4>${pages.map(p=>`<a href="#${p[0]}">${p[1]}</a>`).join("")}</div>
 <div><h4>Connect</h4>${C.social.map(s=>s.url?`<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.name}</a>`:`<a style="opacity:.5">${s.name} (add link)</a>`).join("")}<a href="mailto:${C.email}">Email</a></div>
-<div><h4>My Business</h4><a href="${C.hanov}" target="_blank" rel="noopener noreferrer">Hanov Store</a></div></div><p style="margin-top:28px;font-size:.8rem">\u00a9 2026 Tech by Hamidi \u00b7 Abdihamid Siraji \u00b7 Nairobi, Kenya</p>`;
+<div><h4>My Business</h4><a href="${C.hanov}" target="_blank" rel="noopener noreferrer">Hanov Electronics</a></div></div><p style="margin-top:28px;font-size:.8rem">\u00a9 2026 Tech by Hamidi \u00b7 Abdihamid Siraji \u00b7 Nairobi, Kenya</p>`;
 $("#mb").onclick=()=>{const o=$("#nav").classList.toggle("open");$("#mb").setAttribute("aria-expanded",o)};
 addEventListener("hashchange",draw);draw();
 </script>
